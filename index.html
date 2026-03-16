@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandonia Golf Club | Pretoria, South Africa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="28" stroke="#C9A84C" stroke-width="1.5"/>
+            <path d="M20 42 L20 18 L28 28 L36 18 L36 42" stroke="#C9A84C" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+            <path d="M16 42 L44 42" stroke="#C9A84C" stroke-width="1"/>
+            <circle cx="30" cy="14" r="3" fill="#C9A84C" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">SANDONIA</span>
+          <span class="logo-sub">GOLF CLUB</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#course">The Course</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#booking" class="nav-cta">Book a Round</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="img-course-overview.png" alt="Sandonia Golf Club course overview" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Pretoria · South Africa · Est. 1999</p>
+      <h1 class="hero-title reveal-up">
+        <span>Where the</span>
+        <em>Bushveld</em>
+        <span>Meets the Fairway</span>
+      </h1>
+      <p class="hero-desc reveal-up">A family‑friendly 9‑hole parkland course near Roodeplaat Dam — challenging starters and low‑handicappers alike.</p>
+      <div class="hero-actions reveal-up">
+        <a href="#booking" class="btn btn-primary">Book a Round</a>
+        <a href="#course" class="btn btn-ghost">Explore the Course</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">9</span>
+        <span class="stat-label">Greens</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">18</span>
+        <span class="stat-label">Holes</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">34</span>
+        <span class="stat-label">Par</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">3,022<small>m</small></span>
+        <span class="stat-label">Length</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal-left">
+            <img src="img-bushveld.png" alt="Sandonia bushveld fairway" />
+          </div>
+          <div class="about-img-accent reveal-left" style="animation-delay:.2s">
+            <img src="img-water-hazard.png" alt="Sandonia water hazard" />
+            <div class="accent-badge">
+              <span>Since</span>
+              <strong>1999</strong>
+            </div>
+          </div>
+        </div>
+        <div class="about-copy reveal-right">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title">A Course Woven into the Bushveld</h2>
+          <p>Nestled among the natural beauty of Kameeldrift East and the tranquil surrounds of <strong>Roodeplaat Dam</strong>, Sandonia Golf Club has been welcoming golfers of all abilities since 1999.</p>
+          <p>Our 9‑green, 18‑hole layout is crafted to blend seamlessly with the indigenous bushveld landscape — tight fairways wind through native vegetation while our <em>Bent Grass greens</em> run true and fast, rewarding precision over power.</p>
+          <p>Whether you arrive as a first-time golfer or a seasoned low‑handicapper, you'll find a genuine challenge, warm hospitality, and the unmistakable spirit of South African golf.</p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <div class="highlight-icon">⛳</div>
+              <div>
+                <strong>Official Club Rating 68</strong>
+                <span>Fully affiliated with SAGA</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">🌿</div>
+              <div>
+                <strong>Bushveld-integrated Design</strong>
+                <span>18 holes in natural surrounds</span>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="highlight-icon">👨‍👩‍👧</div>
+              <div>
+                <strong>Family Atmosphere</strong>
+                <span>Welcoming to all ages &amp; skill levels</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COURSE ─── -->
+  <section id="course" class="section course">
+    <div class="course-bg-text">GOLF</div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">The Course</p>
+        <h2 class="section-title">Parkland Precision</h2>
+        <p class="section-intro">9 greens, 18 tee configurations — every round tells a different story.</p>
+      </div>
+      <div class="course-stats-grid">
+        <div class="course-card reveal-up">
+          <div class="course-card-icon">🏌️</div>
+          <h3>Par 34</h3>
+          <p>A compact par requiring accuracy off the tee and deft putting on our fast Bent Grass surfaces.</p>
+        </div>
+        <div class="course-card reveal-up" style="animation-delay:.1s">
+          <div class="course-card-icon">📏</div>
+          <h3>3,022 Metres</h3>
+          <p>5,666 yards of undulating parkland terrain. Short enough to walk comfortably, long enough to earn your score.</p>
+        </div>
+        <div class="course-card reveal-up" style="animation-delay:.2s">
+          <div class="course-card-icon">🌾</div>
+          <h3>Bent Grass Greens</h3>
+          <p>Championship-quality putting surfaces that roll true. Patience and local knowledge are your greatest assets.</p>
+        </div>
+        <div class="course-card reveal-up" style="animation-delay:.3s">
+          <div class="course-card-icon">🌳</div>
+          <h3>Bushveld Character</h3>
+          <p>Indigenous trees and natural rough frame every fairway — a visually stunning backdrop unique to the Highveld.</p>
+        </div>
+      </div>
+
+      <div class="scorecard reveal-up">
+        <h3>Course Scorecard <span>(Front 9)</span></h3>
+        <div class="scorecard-table-wrap">
+          <table class="scorecard-table">
+            <thead>
+              <tr>
+                <th>Hole</th>
+                <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+                <th>6</th><th>7</th><th>8</th><th>9</th><th>OUT</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-par">
+                <td>Par</td>
+                <td>4</td><td>3</td><td>4</td><td>4</td><td>5</td>
+                <td>4</td><td>3</td><td>4</td><td>3</td><td>34</td>
+              </tr>
+              <tr class="row-metres">
+                <td>Metres</td>
+                <td>320</td><td>148</td><td>365</td><td>310</td><td>506</td>
+                <td>360</td><td>165</td><td>340</td><td>508</td><td>3,022</td>
+              </tr>
+              <tr class="row-hcp">
+                <td>Hdcp</td>
+                <td>7</td><td>13</td><td>1</td><td>9</td><td>5</td>
+                <td>3</td><td>17</td><td>11</td><td>15</td><td>—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scorecard-note">* 18‑hole play uses separate tee positions for the second loop. Ask the pro shop for the back‑9 tee map.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FACILITIES ─── -->
+  <section id="facilities" class="section facilities">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Facilities</p>
+        <h2 class="section-title">Everything You Need</h2>
+        <p class="section-intro">From the first tee to the braai, Sandonia has you covered.</p>
+      </div>
+      <div class="facilities-grid">
+        <div class="facility-item reveal-up">
+          <div class="facility-img">
+            <img src="img-clubhouse.png" alt="Sandonia thatched clubhouse" />
+          </div>
+          <div class="facility-body">
+            <h3>Clubhouse</h3>
+            <p>A welcoming hub for pre-round coffees, post-round drinks, and everything in between. The social atmosphere is the heart of Sandonia.</p>
+          </div>
+        </div>
+        <div class="facility-item reveal-up" style="animation-delay:.1s">
+          <div class="facility-img">
+            <img src="img-golfer-sunset.png" alt="Golfer at Sandonia at sunset" />
+          </div>
+          <div class="facility-body">
+            <h3>Driving Range</h3>
+            <p>Warm up your swing before heading out. Our driving range caters to all abilities — a perfect place to dial in your distances.</p>
+          </div>
+        </div>
+        <div class="facility-item reveal-up" style="animation-delay:.2s">
+          <div class="facility-img">
+            <img src="img-patio.png" alt="Sandonia outdoor patio area" />
+          </div>
+          <div class="facility-body">
+            <h3>Cart &amp; Club Rentals</h3>
+            <p>Golf carts, pull-carts, and club hire available at the pro shop. Walk the course or ride — the choice is yours.</p>
+          </div>
+        </div>
+        <div class="facility-item reveal-up" style="animation-delay:.3s">
+          <div class="facility-img">
+            <img src="img-braai-lapa.png" alt="Sandonia braai and lapa area" />
+          </div>
+          <div class="facility-body">
+            <h3>Braai &amp; Social Area</h3>
+            <p>Fire up the braai after your round and relive every birdie (and bogey) with fellow members. It's the Sandonia way.</p>
+          </div>
+        </div>
+        <div class="facility-item reveal-up" style="animation-delay:.1s">
+          <div class="facility-img">
+            <img src="img-bar.png" alt="Sandonia clubhouse bar" />
+          </div>
+          <div class="facility-body">
+            <h3>Bar &amp; Lounge</h3>
+            <p>Unwind after your round at our fully stocked bar. Cold drinks, good company, and the best post-round atmosphere in Gauteng.</p>
+          </div>
+        </div>
+        <div class="facility-item reveal-up" style="animation-delay:.2s">
+          <div class="facility-img">
+            <img src="img-course-overview.png" alt="Sandonia scenic course view" />
+          </div>
+          <div class="facility-body">
+            <h3>Scenic Surrounds</h3>
+            <p>Steps from Roodeplaat Dam, the course offers breathtaking views of the Highveld bushveld — wildlife sightings not uncommon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── GALLERY ─── -->
+  <section id="gallery" class="section gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">Life at Sandonia</h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item g-large reveal-up">
+        <img src="img-course-overview.png" alt="Course overview with bunker" />
+        <div class="gallery-overlay"><span>The Course</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.05s">
+        <img src="img-bushveld.png" alt="Bushveld fairway" />
+        <div class="gallery-overlay"><span>Bushveld Fairways</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.1s">
+        <img src="img-water-hazard.png" alt="Water hazard" />
+        <div class="gallery-overlay"><span>Water Hazard</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.15s">
+        <img src="img-golfer-sunset.png" alt="Golfer at golden hour" />
+        <div class="gallery-overlay"><span>Golden Hour</span></div>
+      </div>
+      <div class="gallery-item g-tall reveal-up" style="animation-delay:.2s">
+        <img src="img-patio.png" alt="Outdoor patio" />
+        <div class="gallery-overlay"><span>Outdoor Patio</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.25s">
+        <img src="img-clubhouse.png" alt="Thatched clubhouse" />
+        <div class="gallery-overlay"><span>The Clubhouse</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.3s">
+        <img src="img-braai-lapa.png" alt="Braai lapa" />
+        <div class="gallery-overlay"><span>Braai &amp; Lapa</span></div>
+      </div>
+      <div class="gallery-item reveal-up" style="animation-delay:.35s">
+        <img src="img-bar.png" alt="Clubhouse bar" />
+        <div class="gallery-overlay"><span>The Bar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MEMBERSHIP ─── -->
+  <section id="membership" class="section membership">
+    <div class="membership-bg">
+      <img src="img-course-overview.png" alt="Sandonia Golf Club course" />
+      <div class="membership-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="membership-content">
+        <div class="section-header reveal-up" style="text-align:left">
+          <p class="section-eyebrow light">Membership</p>
+          <h2 class="section-title light">Join the Sandonia Family</h2>
+          <p class="section-intro light">Full SAGA affiliation. Official handicap. Unlimited access to one of Gauteng's finest bushveld courses.</p>
+        </div>
+        <div class="membership-cards">
+          <div class="mem-card reveal-up">
+            <div class="mem-card-icon">🏅</div>
+            <h3>Full Membership</h3>
+            <ul>
+              <li>Full SAGA affiliation</li>
+              <li>Official handicap card</li>
+              <li>Play at other affiliated clubs as a visitor</li>
+              <li>Access to all club competitions</li>
+              <li>Discounted green fees</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary">Enquire Now</a>
+          </div>
+          <div class="mem-card mem-card-featured reveal-up" style="animation-delay:.15s">
+            <div class="mem-badge">Most Popular</div>
+            <div class="mem-card-icon">⭐</div>
+            <h3>Social Membership</h3>
+            <ul>
+              <li>Clubhouse access</li>
+              <li>Braai area privileges</li>
+              <li>Discounted green fees</li>
+              <li>Monthly social events</li>
+              <li>Free club newsletter</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary">Enquire Now</a>
+          </div>
+          <div class="mem-card reveal-up" style="animation-delay:.3s">
+            <div class="mem-card-icon">🌱</div>
+            <h3>Junior Membership</h3>
+            <ul>
+              <li>Under 18 years</li>
+              <li>Supervised junior programme</li>
+              <li>SAGA junior affiliation</li>
+              <li>Group coaching sessions</li>
+              <li>Junior competitions</li>
+            </ul>
+            <a href="#booking" class="btn btn-primary">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PRICING ─── -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <div class="section-header reveal-up" style="text-align:center">
+        <p class="section-eyebrow">Rates</p>
+        <h2 class="section-title">Green Fees &amp; Specials</h2>
+        <p class="section-intro">Affordable golf, every day of the week.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Weekday Specials -->
+        <div class="pricing-card pricing-card-featured reveal-up">
+          <div class="pricing-card-header">
+            <h3>Weekday Specials</h3>
+            <p class="pricing-subtitle">2 Players + Cart included</p>
+          </div>
+          <div class="pricing-card-body">
+            <ul class="pricing-list">
+              <li><span class="day">Monday</span><span class="price">R275</span></li>
+              <li><span class="day">Tuesday</span><span class="price">R300</span></li>
+              <li><span class="day">Wednesday</span><span class="price">R350</span></li>
+              <li><span class="day">Thursday</span><span class="price">R375</span></li>
+              <li><span class="day">Friday</span><span class="price">R400</span></li>
+            </ul>
+            <div class="pricing-note">Walking players: <strong>R100</strong> per person (weekdays)</div>
+          </div>
+        </div>
+
+        <!-- Weekend Rates -->
+        <div class="pricing-card reveal-up" style="animation-delay:.15s">
+          <div class="pricing-card-header">
+            <h3>Weekend Rates</h3>
+            <p class="pricing-subtitle">Saturday &amp; Sunday</p>
+          </div>
+          <div class="pricing-card-body">
+            <ul class="pricing-list pricing-list-simple">
+              <li><span class="day">Green Fees</span><span class="price">R130</span><span class="per">/ player</span></li>
+              <li><span class="day">Cart Hire</span><span class="price">R350</span><span class="per">/ cart</span></li>
+              <li><span class="day">Pull Cart</span><span class="price">R30</span><span class="per">/ round</span></li>
+            </ul>
+            <div class="pricing-note">No specials on weekends — standard rates apply.</div>
+          </div>
+        </div>
+
+        <!-- Equipment Hire -->
+        <div class="pricing-card reveal-up" style="animation-delay:.3s">
+          <div class="pricing-card-header">
+            <h3>Equipment Hire</h3>
+            <p class="pricing-subtitle">Available daily, no booking needed</p>
+          </div>
+          <div class="pricing-card-body">
+            <ul class="pricing-list pricing-list-simple">
+              <li><span class="day">Pull Cart</span><span class="price">R30</span><span class="per">/ round</span></li>
+              <li><span class="day">Cart Hire</span><span class="price">R350</span><span class="per">/ cart</span></li>
+            </ul>
+            <div class="pricing-note">Available Monday – Sunday. Book on the day at the clubhouse.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BOOKING ─── -->
+  <section id="booking" class="section booking">
+    <div class="container">
+      <div class="booking-wrap">
+        <div class="booking-intro reveal-left">
+          <p class="section-eyebrow">Tee Times</p>
+          <h2 class="section-title">Book Your Round</h2>
+          <p>Reserve your tee time online — easy weekend availability, beautiful bushveld setting. Tee times available 7 days a week from 06:00 to 15:00.</p>
+          <div class="booking-info-list">
+            <div class="binfo">
+              <span class="binfo-icon">🕕</span>
+              <div><strong>Opening Hours</strong><br/>Monday – Sunday: 06:00 – 18:00</div>
+            </div>
+            <div class="binfo">
+              <span class="binfo-icon">📞</span>
+              <div><strong>Phone Booking</strong><br/>+27 82 564 0835</div>
+            </div>
+            <div class="binfo">
+              <span class="binfo-icon">✉️</span>
+              <div><strong>Email</strong><br/>sandoniagolfcourse@gmail.com</div>
+            </div>
+          </div>
+        </div>
+        <div class="booking-form-wrap reveal-right">
+          <!-- STEP 1: Details & Quote -->
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-steps">
+              <div class="form-step-indicator">
+                <span class="step-dot active" data-step="1">1</span>
+                <span class="step-line"></span>
+                <span class="step-dot" data-step="2">2</span>
+              </div>
+            </div>
+
+            <!-- Step 1: Your Details -->
+            <div id="step1" class="form-step-panel">
+              <h3>Get a Quote</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" name="fname" placeholder="John" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" name="lname" placeholder="Smith" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+27 82 000 0000" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date">Date</label>
+                  <input type="date" id="date" name="date" required />
+                </div>
+                <div class="form-group">
+                  <label for="tee-time">Tee Time</label>
+                  <select id="tee-time" name="tee-time" required>
+                    <option value="" disabled selected>Select time</option>
+                    <option>06:00</option><option>06:30</option><option>07:00</option>
+                    <option>07:30</option><option>08:00</option><option>08:30</option>
+                    <option>09:00</option><option>09:30</option><option>10:00</option>
+                    <option>10:30</option><option>11:00</option><option>11:30</option>
+                    <option>12:00</option><option>12:30</option><option>13:00</option>
+                    <option>13:30</option><option>14:00</option><option>14:30</option>
+                    <option>15:00</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="players">Number of Players</label>
+                  <select id="players" name="players" required>
+                    <option value="" disabled selected>Select</option>
+                    <option>1</option><option>2</option><option>3</option><option>4</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="holes">Holes</label>
+                  <select id="holes" name="holes" required>
+                    <option value="" disabled selected>Select</option>
+                    <option>9 Holes</option>
+                    <option>18 Holes</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="transport">How will you play?</label>
+                  <select id="transport" name="transport" required>
+                    <option value="" disabled selected>Select</option>
+                    <option value="cart">With a Cart</option>
+                    <option value="walk">Walking</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="notes">Special Requests</label>
+                <textarea id="notes" name="notes" placeholder="Any special requests or notes for our team..." rows="2"></textarea>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" id="getQuoteBtn">
+                Get Estimate
+              </button>
+            </div>
+
+            <!-- Step 2: Quote Breakdown -->
+            <div id="step2" class="form-step-panel" style="display:none">
+              <h3>Your Estimate</h3>
+              <div class="quote-summary">
+                <div class="quote-details" id="quoteDetails"></div>
+                <div class="quote-breakdown" id="quoteBreakdown"></div>
+                <div class="quote-total">
+                  <span>Estimated Total</span>
+                  <span class="quote-total-price" id="quoteTotalPrice">R0</span>
+                </div>
+                <p class="quote-pay-note">Payment is made on the day at the clubhouse.</p>
+              </div>
+              <div class="quote-actions">
+                <button type="button" class="btn btn-ghost" id="backToStep1">Edit Details</button>
+                <button type="button" class="btn btn-primary" id="confirmBookingBtn">Confirm Booking</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Success -->
+          <div class="booking-success" id="bookingSuccess" style="display:none">
+            <div class="success-icon">✅</div>
+            <h3>Booking Confirmed!</h3>
+            <p>A confirmation email has been sent to <strong id="confirmEmail"></strong>. The Sandonia team will be in touch to confirm your tee time.</p>
+            <p class="success-reminder">Remember — payment is on the day. See you on the course!</p>
+            <button class="btn btn-ghost" onclick="resetBooking()">Book Another Round</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Contact</p>
+        <h2 class="section-title">Find Us</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-details reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>Plot 23, Kameeldrift East<br/>Pretoria, Tshwane, 0035<br/>Gauteng, South Africa</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+27825640835">+27 82 564 0835</a><br/><a href="tel:+27729393726">+27 72 939 3726</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:sandoniagolfcourse@gmail.com">sandoniagolfcourse@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <p>Monday – Sunday<br/>06:00 – 18:00</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://www.instagram.com/sandonia_golf_club/" target="_blank" rel="noopener" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/p/Sandonia-Golf-Club-100063654754327/" target="_blank" rel="noopener" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal-right">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3589.372!2d28.3316!3d-25.6638!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9564f3f1a4cdef%3A0x1c6a7f3b9d2e4a5c!2sSandonia+Golf+Club!5e0!3m2!1sen!2sza!4v1680000000000"
+            width="100%"
+            height="420"
+            style="border:0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Sandonia Golf Club Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo footer-logo">
+            <div class="logo-emblem">
+              <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" stroke="#C9A84C" stroke-width="1.5"/>
+                <path d="M20 42 L20 18 L28 28 L36 18 L36 42" stroke="#C9A84C" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+                <path d="M16 42 L44 42" stroke="#C9A84C" stroke-width="1"/>
+                <circle cx="30" cy="14" r="3" fill="#C9A84C" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-main">SANDONIA</span>
+              <span class="logo-sub">GOLF CLUB</span>
+            </div>
+          </div>
+          <p>One of Gauteng's finest bushveld golf experiences — nestled beside Roodeplaat Dam in Kameeldrift East, Pretoria.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#course">The Course</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#booking">Book a Round</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+27825640835">+27 82 564 0835</a></li>
+            <li><a href="mailto:sandoniagolfcourse@gmail.com">sandoniagolfcourse@gmail.com</a></li>
+            <li>Plot 23, Kameeldrift East<br/>Pretoria, 0035</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Sandonia Golf Club. All rights reserved.</p>
+        <p class="footer-credit">Kameeldrift East · Pretoria · Gauteng · South Africa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js?v=3"></script>
+</body>
+</html>
